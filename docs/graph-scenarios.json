@@ -1,0 +1,46 @@
+{
+  "title": "LangGraph / Public case",
+  "repository_url": "https://github.com/Ste5anSec/langgraph-integration-demo",
+  "provenance": "Presentation derived from existing public material. Full MatrixBound implementation is excluded.",
+  "groups": [
+    {
+      "id": "SYNTHETIC HOST",
+      "nodes": [
+        {
+          "id": "APPROVAL-STATE",
+          "rule": "Keep permitted actions and stored approval decisions consistent.",
+          "url": "https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md",
+          "source_record": {
+            "file": "README.md",
+            "revision": "a41c2a3554f85fc8517ad20a794c538037b0f347",
+            "basis": "existing public case summary"
+          },
+          "outcome": "Three inconsistencies are reported for the synthetic host. No upstream-framework claim.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Permitted action in the sample host.",
+              "expected": "The response and stored decision agree.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md"
+              ]
+            },
+            {
+              "kind": "negative",
+              "label": "Denied action or restart boundary.",
+              "expected": "Protected state remains consistent with the decision.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

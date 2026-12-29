@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="820" viewBox="0 0 1880 820" role="img"><title>Boundary graph: rules and scenarios</title>
+<rect width="1880" height="820" fill="#07111f"/>
+<circle cx="40" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="40" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="160" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="280" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="400" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="520" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="640" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="760" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="880" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1000" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1120" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1240" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1360" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1480" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1600" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1720" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="230" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="350" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="470" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="590" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<circle cx="1840" cy="710" r="1" fill="#0f1c2b" stroke="#0f1c2b" stroke-width="1"/>
+<text x="65" y="80" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="42" font-weight="700" fill="#edf4ff">LANGGRAPH / PUBLIC CASE / BOUNDARY GRAPH</text>
+<text x="65" y="125" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="25" font-weight="400" fill="#9eafc5">1 sections · 1 rule entries · 2 scenario branches</text>
+<circle cx="1160" cy="177" r="7" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+<text x="1182" y="182" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#9eafc5">Normal scenario</text>
+<circle cx="1450" cy="177" r="7" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+<text x="1472" y="182" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#9eafc5">Negative scenario</text>
+<g><title>NORMAL / PUBLIC SUMMARY: Permitted action in the sample host.</title>
+<path d="M520 410 L615 275" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="615" cy="275" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="615" cy="275" r="6" fill="#53d9b0" stroke="#53d9b0" stroke-width="2"/>
+</g>
+<g><title>NEGATIVE / PUBLIC SUMMARY: Denied action or restart boundary.</title>
+<path d="M520 410 L655 555" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="655" cy="555" r="15" fill="#142434" stroke="#142434" stroke-width="2"/>
+<circle cx="655" cy="555" r="6" fill="#ef83ae" stroke="#ef83ae" stroke-width="2"/>
+</g>
+<a href="https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md"><title>Keep permitted actions and stored approval decisions consistent. | Three inconsistencies are reported for the synthetic host. No upstream-framework claim.</title>
+<circle cx="520" cy="410" r="36" fill="#17283a" stroke="#17283a" stroke-width="2"/>
+<circle cx="520" cy="410" r="27" fill="#0e2031" stroke="#62cdeb" stroke-width="3"/>
+<circle cx="520" cy="410" r="5" fill="#35566f" stroke="#35566f" stroke-width="2"/>
+<text x="565" y="407" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="29" font-weight="700" fill="#edf4ff">APPROVAL-STATE</text>
+<text x="565" y="439" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#9eafc5">SYNTHETIC HOST · Keep permitted actions and stored appr…</text>
+</a>
+<text x="65" y="756" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#9eafc5">Colors describe scenario kind, not pass/fail. Dashed branches are planned, not confirmed executions.</text>
+<text x="65" y="793" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#9eafc5">Recorded outcomes and sources: matrix catalog · Editable layout: Obsidian Canvas.</text>
+</svg>

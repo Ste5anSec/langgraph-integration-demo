@@ -1,0 +1,67 @@
+{
+  "nodes": [
+    {
+      "id": "ba29297b6c4f8486",
+      "type": "text",
+      "x": 0,
+      "y": -230,
+      "width": 1700,
+      "height": 170,
+      "text": "# LangGraph / Public case / Boundary graph\n\nGreen: normal · Pink: negative · Color is not pass/fail.\nPLANNED: execution unconfirmed. Lines show catalog membership.\nOpen GRAPH.md for the picture; select a scenario to read its source and result."
+    },
+    {
+      "id": "182388b0ace6e72c",
+      "type": "text",
+      "x": 485,
+      "y": 611,
+      "width": 390,
+      "height": 150,
+      "text": "## APPROVAL-STATE\nSYNTHETIC HOST\n\nKeep permitted actions and stored approval decisions consistent.\n\n[Source](https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "ff574d81df4acd10",
+      "type": "text",
+      "x": 950,
+      "y": 436,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PUBLIC SUMMARY**\n\nPermitted action in the sample host.\n\nExpected: The response and stored decision agree.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: Three inconsistencies are reported for the synthetic host. No upstream-framework claim.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "930d5cf99e1f4942",
+      "type": "text",
+      "x": 950,
+      "y": 836,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PUBLIC SUMMARY**\n\nDenied action or restart boundary.\n\nExpected: Protected state remains consistent with the decision.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: Three inconsistencies are reported for the synthetic host. No upstream-framework claim.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/langgraph-integration-demo/blob/a41c2a3554f85fc8517ad20a794c538037b0f347/README.md)",
+      "color": "#ef83ae"
+    }
+  ],
+  "edges": [
+    {
+      "id": "adb35024f8eceb02",
+      "fromNode": "182388b0ace6e72c",
+      "fromSide": "right",
+      "toNode": "ff574d81df4acd10",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "PUBLIC SUMMARY"
+    },
+    {
+      "id": "6f6da0b8fde700ee",
+      "fromNode": "182388b0ace6e72c",
+      "fromSide": "right",
+      "toNode": "930d5cf99e1f4942",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "PUBLIC SUMMARY"
+    }
+  ]
+}
